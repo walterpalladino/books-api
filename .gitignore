@@ -1,0 +1,16 @@
+# Build output
+/target
+
+# Local settings (keep the example)
+.env
+.env.*
+!.env.example
+
+# SQLite database and its temporary files
+*.db
+*.db-*
+
+# OS and editor files
+.DS_Store
+.vscode/
+.idea/
